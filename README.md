@@ -21,12 +21,12 @@ $ pip install -r requirements_dev.txt
 
 ## Running `main.py`
 ```bash
-$ python -m src.main
+$ python -m agents_and_games.main
 ```
 
 ## Running Pylint (with `requirements_dev.txt`)
 ```bash
-$ pylint src/<name_of_file>
+$ pylint agents_and_games/<name_of_file>
 ```
 
 ## Running a Single Unit Test (with `requirements_dev.txt`)
@@ -55,4 +55,4 @@ Attila Kékesi
 - [Connect4](https://en.wikipedia.org/wiki/Connect_Four)
 
 ## License
-Code released under the [MIT License](https://github.com/akekesi/connect4/blob/main/LICENSE).
+Code released under the [MIT License](https://github.com/akekesi/agents_and_games/blob/main/LICENSE).

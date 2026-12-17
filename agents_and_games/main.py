@@ -6,6 +6,7 @@ from agents_and_games.agents.agent_random import AgentRandom
 from agents_and_games.agents.agent_minimax import AgentMinimax
 from agents_and_games.agents.agent_mcts import AgentMCTS
 from agents_and_games.agents.agent_model_tic_tac_toe import AgentModelTicTacToe
+from agents_and_games.agents.agent_stalker import AgentStalker
 
 
 class AgentExit:
@@ -29,6 +30,7 @@ def main(game_constructor):
             iterations=1000,
         ),
         "5": AgentModelTicTacToe(),
+        "6": AgentStalker(),
     }
     answers = players_dict.keys()
     players_text = (", ".join(f"{key} - {player.__class__.__name__.replace("Agent", "")}" for key, player in players_dict.items()))
